@@ -1,0 +1,121 @@
+{
+    "seo": {
+        "title": "DAIR FUMIGACIONES C.A.",
+        "description": "DAIR FUMIGACIONES C.A. con 25 años de funcionamiento es la empresa líder en control de plagas en Venezuela ya que somos la fumigadora que posee por un amplio margen la cartera de clientes corporativos y residenciales más numerosa del mercado nacional",
+        "keywords": ""
+    },
+    "heroSlides": [
+        {
+            "id": "slide-1",
+            "image": "Slider/Carrusel-Home-1.jpg",
+            "title": ""
+        },
+        {
+            "id": "slide-2",
+            "image": "Slider/Carrusel-Home-2.jpg",
+            "title": ""
+        },
+        {
+            "id": "slide-3",
+            "image": "Slider/Carrusel-Home-3.jpg",
+            "title": ""
+        },
+        {
+            "id": "slide-4",
+            "image": "Slider/Carrusel-Home-4.jpg",
+            "title": ""
+        }
+    ],
+    "introServices": [
+        {
+            "id": "chiripas",
+            "title": "Control de Chiripas",
+            "description": "Con productos en polvo desarrollados para cada espacio controlamos y prevenimos de infestaciones de chiripas.",
+            "icon": "icon-intro/iconos-control-services-chiripas.png",
+            "theme": "pink",
+            "ctaText": "Saber más",
+            "to": "/servicios-residenciales"
+        },
+        {
+            "id": "roedores",
+            "title": "Control de Roedores",
+            "description": "Los roedores son la plaga más difícil de combatir y Dair Fumigaciones ha hecho del control de roedores su especialidad.",
+            "icon": "icon-intro/iconos-control-services-roedores.png",
+            "theme": "cyan",
+            "ctaText": "Saber más",
+            "to": "/servicios-residenciales"
+        },
+        {
+            "id": "mosquitos",
+            "title": "Control de Mosquitos",
+            "description": "Los insectos voladores son una plaga de salud pública Dair Fumigaciones hace su control y los asesora en la intalación de barreras mecánicas.",
+            "icon": "icon-intro/iconos-control-services-mosquitos.png",
+            "theme": "cyan",
+            "ctaText": "Saber más",
+            "to": "/servicios-residenciales"
+        },
+        {
+            "id": "pulgas",
+            "title": "Control de Pulgas",
+            "description": "Con insecticidas especiales aplicados por la vida de la aspersión controlamos estos ectoparásitos tan perjudiciales para la salud.",
+            "icon": "icon-intro/iconos-control-services-pulgas.png",
+            "theme": "green",
+            "ctaText": "Saber más",
+            "to": "/servicios-residenciales"
+        },
+        {
+            "id": "termitas",
+            "title": "Control de Termitas",
+            "description": "Hacemos control de termitas de madera seca o subterráneas. Poseemos maquinaria industrial fabricada para la inyección de insecticida contra termitas en el suelo.",
+            "icon": "icon-intro/iconos-control-services-termitas.png",
+            "theme": "blue",
+            "ctaText": "Saber más",
+            "to": "/servicios-residenciales"
+        }
+    ],
+    "clientsSection": {
+        "title": "Nuestros Clientes",
+        "ctaText": "Más Clientes",
+        "to": "/quienes-somos",
+        "items": [
+            {
+                "id": "client-5",
+                "name": "Cliente 5",
+                "logo": "clientes/clientes-home/client-5.png"
+            },
+            {
+                "id": "client-2",
+                "name": "Cliente 2",
+                "logo": "clientes/clientes-home/client-2.png"
+            },
+            {
+                "id": "client-3",
+                "name": "Cliente 3",
+                "logo": "clientes/clientes-home/client-3.png"
+            },
+            {
+                "id": "client-4",
+                "name": "Cliente 4",
+                "logo": "clientes/clientes-home/client-4.png"
+            },
+            {
+                "id": "client-1",
+                "name": "Cliente 1",
+                "logo": "clientes/clientes-home/client-1.png"
+            },
+            {
+                "id": "client-6",
+                "name": "Cliente 6",
+                "logo": "clientes/clientes-home/client-6.jpg"
+            }
+        ]
+    },
+    "recognition": {
+        "image": "logo-reconocimiento-1.png",
+        "alt": "Reconocimiento Dair Fumigaciones"
+    },
+    "videoSection": {
+        "src": "/media/dair.mp4",
+        "type": "video/mp4"
+    }
+}

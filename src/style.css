@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+	--brand-primary: #f53855;
+	--brand-primary-hover: #e02442;
+	--brand-soft: #ffecec;
+	--ink-heading: #0b132a;
+	--ink-body: #4f5665;
+	--surface-subtle: #f8f8f8;
+}
+
+@layer base {
+	body {
+		background-color: #ffffff;
+		color: var(--ink-body);
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		color: var(--ink-heading);
+	}
+}
+
+/* Sombra difuminada roja de la plantilla */
+.shadow-brand {
+	box-shadow: 0px 20px 20px -15px rgba(245, 56, 85, 0.55);
+}
+
+.shadow-brand-md {
+	box-shadow: 0px 20px 40px -15px rgba(245, 56, 85, 0.75);
+}
+
+.hover\:shadow-brand:hover {
+	box-shadow: 0px 20px 20px -15px rgba(245, 56, 85, 0.55);
+}
+
+.hover\:shadow-brand-md:hover {
+	box-shadow: 0px 20px 40px -15px rgba(245, 56, 85, 0.75);
+}
+
+/* Línea inferior animada desde el centro (ideal para enlaces de navegación) */
+.animation-hover {
+	position: relative;
+}
+
+.animation-hover::after {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	width: 0;
+	height: 2px;
+	background-color: var(--brand-primary);
+	transition:
+		width 0.3s ease,
+		left 0.3s ease;
+}
+
+.animation-hover:hover::after,
+.animation-active::after {
+	left: 0;
+	width: 100%;
+}

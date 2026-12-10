@@ -1,0 +1,143 @@
+{
+    "company": {
+        "name": "DAIR FUMIGACIONES C.A.",
+        "shortName": "Dair Fumigaciones",
+        "logo": "logo.jpg",
+        "favicon": "fumigaciones-favicon.png",
+        "aboutSummary": "Con 30 años de funcionamiento es la empresa líder en control de plagas en Venezuela, ya que somos la fumigadora que posee por un amplio margen la cartera de clientes corporativos y residenciales más numerosa del mercado nacional",
+        "copyright": "Copyright Dair Fumigaciones. Todos los derechos Reservados"
+    },
+    "contact": {
+        "addressLines": [
+            "Av. Lecuna, Esquina Velásquez",
+            "a Miseria, Torre Profesional",
+            "del Centro, Piso 1, Ofic. 100,",
+            "Santa Rosalía, Caracas"
+        ],
+        "phones": [
+            "+582125421485",
+            "+582125431855",
+            "+582125411829"
+        ],
+        "whatsapp": {
+            "number": "584127081929",
+            "display": "+584127081929",
+            "label": "WhatsApp 24 hrs. 365 días",
+            "ctaText": "Cotizaciones via Whatsapp",
+            "url": "https://api.whatsapp.com/send?phone=584127081929"
+        },
+        "email": "contacto@dairfumigaciones.net"
+    },
+    "navigation": [
+        {
+            "label": "Home",
+            "to": "/"
+        },
+        {
+            "label": "Quienes somos",
+            "to": "/quienes-somos"
+        },
+        {
+            "label": "Servicios",
+            "to": "/servicios-residenciales",
+            "children": [
+                {
+                    "label": "Servicios Residenciales",
+                    "to": "/servicios-residenciales"
+                },
+                {
+                    "label": "Comercial e Industrial",
+                    "to": "/comercial-industrial"
+                },
+                {
+                    "label": "Tratamientos Covid",
+                    "to": "/tratamiento-covid"
+                },
+                {
+                    "label": "Sistema de Inspecciones",
+                    "to": "/sistema-de-inspecciones"
+                }
+            ]
+        },
+        {
+            "label": "Plagas",
+            "to": "/plagas"
+        },
+        {
+            "label": "Contacto",
+            "to": "/contacto"
+        }
+    ],
+    "footerLinks": {
+        "usefulLinks": [
+            {
+                "label": "Home",
+                "to": "/"
+            },
+            {
+                "label": "Quienes somos",
+                "to": "/quienes-somos"
+            },
+            {
+                "label": "Servicios Residenciales",
+                "to": "/servicios-residenciales"
+            },
+            {
+                "label": "Comercial e Industrial",
+                "to": "/comercial-industrial"
+            },
+            {
+                "label": "Contacto",
+                "to": "/contacto"
+            }
+        ],
+        "servicesLinks": [
+            {
+                "label": "Control de Chiripas y Cucarachas",
+                "to": "/servicios-residenciales"
+            },
+            {
+                "label": "Control de Roedores",
+                "to": "/servicios-residenciales"
+            },
+            {
+                "label": "Control de Insectos voladores",
+                "to": "/servicios-residenciales"
+            },
+            {
+                "label": "Control de Hormigas y Bachacos",
+                "to": "/servicios-residenciales"
+            },
+            {
+                "label": "Control de Pulgas y Garrapatas",
+                "to": "/servicios-residenciales"
+            },
+            {
+                "label": "Control de Termitas sub-terraneas y de madera seca",
+                "to": "/servicios-residenciales"
+            }
+        ]
+    },
+    "socialLinks": [
+        {
+            "name": "whatsapp",
+            "url": "https://api.whatsapp.com/send?phone=584127081929",
+            "icon": "social-media-img/whatsapp-icon-1.png"
+        },
+        {
+            "name": "instagram",
+            "url": "https://www.instagram.com/dairfumigaciones/",
+            "icon": "social-media-img/instagram-icon-2.png"
+        },
+        {
+            "name": "facebook",
+            "url": "https://www.facebook.com/people/Dair-Fumigaciones/100063879860798/",
+            "icon": "social-media-img/facebook-icon-3.png"
+        },
+        {
+            "name": "infoguia",
+            "url": "https://infoguia.com/is.asp?emp=dair-fumigaciones-caracas&clte=21982158&ciud=41",
+            "icon": "social-media-img/infoguia-icon-3.png"
+        }
+    ]
+}

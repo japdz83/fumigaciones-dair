@@ -1,0 +1,85 @@
+{
+    "seo": {
+        "title": "Contacto - Dair Fumigaciones",
+        "description": "Contáctanos para cotizaciones, inspecciones y servicios de control de plagas en Venezuela."
+    },
+    "breadcrumb": {
+        "title": "Contacto",
+        "items": [
+            {
+                "label": "Home",
+                "to": "/"
+            },
+            {
+                "label": "Contacto",
+                "to": null
+            }
+        ]
+    },
+    "info": {
+        "address": {
+            "title": "Dirección",
+            "value": "Av. Lecuna, Esq. de Velásquez a Miseria, Torre Profesional del Centro, Piso 1, Ofic. 100, Sta. Rosalía, Caracas, Venezuela. RIF J-30010494-0, Permiso Sanitario DD-441"
+        },
+        "email": {
+            "title": "Email",
+            "value": "contacto@dairfumigaciones.net"
+        },
+        "phones": {
+            "title": "¡Llámanos!",
+            "numbers": [
+                "+582125421485",
+                "+582125431855",
+                "+582125411829"
+            ],
+            "whatsapp": {
+                "label": "WhatsApp 24 hrs. 365 días: +584127081929",
+                "phone": "584127081929",
+                "url": "https://api.whatsapp.com/send?phone=584127081929"
+            }
+        },
+        "socialLinks": [
+            {
+                "id": "whatsapp",
+                "name": "WhatsApp",
+                "url": "https://api.whatsapp.com/send?phone=584127081929",
+                "icon": "social-media-img/whatsapp-icon-1.png"
+            },
+            {
+                "id": "instagram",
+                "name": "Instagram",
+                "url": "https://www.instagram.com/dairfumigaciones/",
+                "icon": "social-media-img/instagram-icon-2.png"
+            },
+            {
+                "id": "facebook",
+                "name": "Facebook",
+                "url": "https://www.facebook.com/people/Dair-Fumigaciones/100063879860798/",
+                "icon": "social-media-img/facebook-icon-3.png"
+            },
+            {
+                "id": "infoguia",
+                "name": "Infoguía",
+                "url": "https://infoguia.com/is.asp?emp=dair-fumigaciones-caracas&clte=21982158&ciud=41",
+                "icon": "social-media-img/infoguia-icon-3.png"
+            }
+        ]
+    },
+    "form": {
+        "fields": {
+            "namePlaceholder": "Tu Nombre",
+            "emailPlaceholder": "Tu Email",
+            "subjectPlaceholder": "Asunto",
+            "phonePlaceholder": "Teléfonos",
+            "messagePlaceholder": "Mensaje"
+        },
+        "submitLabel": "Enviar mensaje",
+        "sendingLabel": "Enviando...",
+        "successMessage": "Tu mensaje ha sido enviado. ¡Gracias!",
+        "errorMessage": "No se pudo enviar tu mensaje. Intenta nuevamente."
+    },
+    "recognition": {
+        "image": "logo-reconocimiento-1.png",
+        "imageAlt": "Reconocimiento Dair Fumigaciones"
+    }
+}

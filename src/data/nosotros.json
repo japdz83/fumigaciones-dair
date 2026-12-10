@@ -1,0 +1,221 @@
+{
+  "seo": {
+    "title": "Quienes Somos - Dair Fumigaciones",
+    "description": "DAIR FUMIGACIONES C.A. con 30 años de funcionamiento es la empresa líder en control de plagas en Venezuela."
+  },
+  "breadcrumb": {
+    "title": "Quienes Somos",
+    "items": [
+      {
+        "label": "Home",
+        "to": "/"
+      },
+      {
+        "label": "Quienes somos",
+        "to": null
+      }
+    ]
+  },
+  "about": {
+    "image": "about.jpg",
+    "title": "DAIR FUMIGACIONES C.A.",
+    "paragraphs": [
+      "Con 30 años de funcionamiento es la empresa líder en control de plagas en Venezuela, ya que somos la fumigadora que posee por un amplio margen la cartera de clientes corporativos y residenciales más numerosa del mercado nacional, y a su vez el mayor promedio de tiempo en años conservando dichos clientes.",
+      "Adicionalmente somos la empresa que tiene la mayor cantidad de clientes fijos en los sectores más exigentes y difíciles para el control de plagas como lo son el sector alimentos (plantas y cadenas de Súper e Hipermercados), el rubro de hotelería de 4 & 5 estrellas más los principales centros comerciales. Nuestras operaciones se extienden a lo largo de todo el territorio nacional para clientes de nivel industrial/corporativos y a nivel comercial/residencial en toda la Gran Caracas."
+    ]
+  },
+  "clients": {
+    "title": "Nuestros Clientes",
+    "items": [
+      {
+        "id": "client-1",
+        "name": "Cliente 1",
+        "logo": "clientes/clientes-all/client-1.jpg"
+      },
+      {
+        "id": "client-2",
+        "name": "Cliente 2",
+        "logo": "clientes/clientes-all/client-2.png"
+      },
+      {
+        "id": "client-3",
+        "name": "Cliente 3",
+        "logo": "clientes/clientes-all/client-3.jpg"
+      },
+      {
+        "id": "client-4",
+        "name": "Cliente 4",
+        "logo": "clientes/clientes-all/client-4.jpeg"
+      },
+      {
+        "id": "client-5",
+        "name": "Cliente 5",
+        "logo": "clientes/clientes-all/client-5.png"
+      },
+      {
+        "id": "client-6",
+        "name": "Cliente 6",
+        "logo": "clientes/clientes-all/client-6.png"
+      },
+      {
+        "id": "client-7",
+        "name": "Cliente 7",
+        "logo": "clientes/clientes-all/client-7.jpg"
+      },
+      {
+        "id": "client-8",
+        "name": "Cliente 8",
+        "logo": "clientes/clientes-all/client-8.jpg"
+      },
+      {
+        "id": "client-9",
+        "name": "Cliente 9",
+        "logo": "clientes/clientes-all/client-9.png"
+      },
+      {
+        "id": "client-10",
+        "name": "Cliente 10",
+        "logo": "clientes/clientes-all/client-10.png"
+      },
+      {
+        "id": "client-11",
+        "name": "Cliente 11",
+        "logo": "clientes/clientes-all/client-11.png"
+      },
+      {
+        "id": "client-12",
+        "name": "Cliente 12",
+        "logo": "clientes/clientes-all/client-12.jpg"
+      },
+      {
+        "id": "client-13",
+        "name": "Cliente 13",
+        "logo": "clientes/clientes-all/client-13.png"
+      },
+      {
+        "id": "client-14",
+        "name": "Cliente 14",
+        "logo": "clientes/clientes-all/client-14.png"
+      },
+      {
+        "id": "client-15",
+        "name": "Cliente 15",
+        "logo": "clientes/clientes-all/client-15.png"
+      },
+      {
+        "id": "client-16",
+        "name": "Cliente 16",
+        "logo": "clientes/clientes-all/client-16.png"
+      },
+      {
+        "id": "client-17",
+        "name": "Cliente 17",
+        "logo": "clientes/clientes-all/client-17.png"
+      },
+      {
+        "id": "client-18",
+        "name": "Cliente 18",
+        "logo": "clientes/clientes-all/client-18.jpg"
+      },
+      {
+        "id": "client-19",
+        "name": "Cliente 19",
+        "logo": "clientes/clientes-all/client-19.jpg"
+      },
+      {
+        "id": "client-20",
+        "name": "Cliente 20",
+        "logo": "clientes/clientes-all/client-20.png"
+      },
+      {
+        "id": "client-21",
+        "name": "Cliente 21",
+        "logo": "clientes/clientes-all/client-21.png"
+      },
+      {
+        "id": "client-22",
+        "name": "Cliente 22",
+        "logo": "clientes/clientes-all/client-22.png"
+      },
+      {
+        "id": "client-23",
+        "name": "Cliente 23",
+        "logo": "clientes/clientes-all/client-23.png"
+      },
+      {
+        "id": "client-24",
+        "name": "Cliente 24",
+        "logo": "clientes/clientes-all/client-24.jpg"
+      },
+      {
+        "id": "client-25",
+        "name": "Cliente 25",
+        "logo": "clientes/clientes-all/client-25.png"
+      },
+      {
+        "id": "client-26",
+        "name": "Cliente 26",
+        "logo": "clientes/clientes-all/client-26.png"
+      },
+      {
+        "id": "client-28",
+        "name": "Cliente 28",
+        "logo": "clientes/clientes-all/client-28.png"
+      },
+      {
+        "id": "client-29",
+        "name": "Cliente 29",
+        "logo": "clientes/clientes-all/client-29.png"
+      },
+      {
+        "id": "client-30",
+        "name": "Cliente 30",
+        "logo": "clientes/clientes-all/client-30.jpg"
+      },
+      {
+        "id": "client-31",
+        "name": "Cliente 31",
+        "logo": "clientes/clientes-all/client-31.png"
+      },
+      {
+        "id": "client-32",
+        "name": "Cliente 32",
+        "logo": "clientes/clientes-all/client-32.png"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "clients-count",
+      "prefix": "+",
+      "value": 200,
+      "suffix": "",
+      "label": "Clientes"
+    },
+    {
+      "id": "locations-count",
+      "prefix": "+",
+      "value": 2340,
+      "suffix": "",
+      "label": "Locales Atendidos"
+    },
+    {
+      "id": "years-count",
+      "prefix": "+",
+      "value": 30,
+      "suffix": "",
+      "label": "Años de Experiencia"
+    },
+    {
+      "id": "quality-count",
+      "prefix": "",
+      "value": 100,
+      "suffix": "%",
+      "label": "Calidad de Servicio"
+    }
+  ],
+  "recognition": {
+    "image": "logo-reconocimiento-1.png",
+    "alt": "Reconocimiento Dair Fumigaciones"
+  }
+}

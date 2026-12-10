@@ -1,0 +1,70 @@
+{
+    "seo": {
+        "title": "Servicios - Dair Fumigaciones",
+        "description": "Control de plagas comercial e industrial con programas de inspección y mantenimiento preventivo."
+    },
+    "breadcrumb": {
+        "title": "Comercial e Industrial",
+        "items": [
+            {
+                "label": "Home",
+                "to": "/"
+            },
+            {
+                "label": "Comercial e Industrial",
+                "to": null
+            }
+        ]
+    },
+    "intro": {
+        "image": "comercial-e-industrial.jpg",
+        "imageAlt": "Comercial e Industrial",
+        "icon": "buildings",
+        "title": "Comercial e Industrial",
+        "description": "Dair Fumigaciones C.A. es la empresa de fumigación Premium de Venezuela con una basta y exitosa experiencia atendiendo profesionalmente la industria y el comercio. Utilizamos plaguicidas y técnicas de aplicación adaptadas para cada tipo de establecimiento a tratar CONTRA TODO TIPO DE PLAGAS. Primero inspeccionamos y luego le presentamos el programa de control y posterior mantenimiento preventivo que necesita su local. Mostramos a continuación algunos de los servicios que prestamos los cuales son ampliamente garantizados"
+    },
+    "details": [
+        {
+            "id": 1,
+            "title": "CONTROL DE CHIRIPAS Y CUCARACHAS",
+            "image": "servicios/comercial-industrial/service-details-01.png",
+            "description": "Con productos en polvo, líquido y gel desarrollados para cada espacio controlamos y prevenimos infestaciones de chiripas y cucarachas aun en los casos más críticos y exigentes. Usamos insecticidas sin olor para las empresas que laboran 24 x 365."
+        },
+        {
+            "id": 2,
+            "title": "CONTROL DE ROEDORES",
+            "image": "servicios/comercial-industrial/service-details-02.png",
+            "description": "Los roedores son la plaga más difícil de controlar y Dair Fumigaciones ha hecho del control de roedores su especialidad. Ofrecemos planes profesionales de control y mantenimiento preventivo mensual para su local, planta, centro comercial u oficina."
+        },
+        {
+            "id": 3,
+            "title": "CONTROL DE PULGAS Y GARRAPATAS",
+            "image": "servicios/comercial-industrial/service-details-03.png",
+            "description": "Con insecticidas especiales aplicados por la vida de la aspersión controlamos estos ectoparásitos tan perjudiciales para la salud de animales domésticos y seres humanos"
+        },
+        {
+            "id": 4,
+            "title": "CONTROL DE TERMITAS SUB-TERRANEAS Y DE MADERA SECA",
+            "image": "servicios/comercial-industrial/service-details-04.png",
+            "description": "Con inyecciones subterráneas a presión y cámaras de gas controlamos las infestaciones de termitas de cualquier tipo."
+        },
+        {
+            "id": 5,
+            "title": "CONTROL DE HORMIGAS Y BACHACOS",
+            "image": "servicios/comercial-industrial/service-details-05.png",
+            "description": "Ofrecemos el control de las persistentes hormigas y bachacos a través de la aplicación de cebos profesionales en gel para apartamentos y casas internamente y cebos en polvo y aspersión de líquidos en áreas exteriores de casas y edificios."
+        },
+        {
+            "id": 6,
+            "title": "CONTROL DE MOSCAS Y MOSQUITOS",
+            "image": "servicios/comercial-industrial/service-details-06.png",
+            "description": "Con aspersiones, nebulizaciones y termo-nebulizaciones de acuerdo al caso controlamos infestaciones de moscas y mosquitos en la industria, el comercio, la oficina y el hogar."
+        },
+        {
+            "id": 7,
+            "title": "INSTALACION DE SISTEMAS DISUASIVOS CONTRA AVES",
+            "image": "servicios/comercial-industrial/service-details-07.png",
+            "description": "Si palomas, zamuros u otras aves están causando problemas sanitarios en su apartamento, casa o edificio, Le ofrecemos la instalación de una variedad de sistemas disuasivos como barreras de plagas, mayas, sistemas ultrasonido y gel repelente, a utilizarse de acuerdo a cada caso y estructura."
+        }
+    ]
+}

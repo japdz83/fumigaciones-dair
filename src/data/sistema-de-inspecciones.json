@@ -1,0 +1,66 @@
+{
+    "seo": {
+        "title": "Servicios - Dair Fumigaciones",
+        "description": "Inspecciones previas y programas de control y mantenimiento preventivo de plagas."
+    },
+    "breadcrumb": {
+        "title": "Inspecciones",
+        "items": [
+            {
+                "label": "Home",
+                "to": "/"
+            },
+            {
+                "label": "Inspecciones",
+                "to": null
+            }
+        ]
+    },
+    "article": {
+        "id": 1,
+        "title": "Inspecciones previas que hace Dair Fumigaciones a algunos clientes.",
+        "image": "about.jpg",
+        "imageAlt": "Inspecciones previas - Dair Fumigaciones",
+        "paragraphs": [
+            {
+                "text": "Dair Fumigaciones C.A. dentro de nuestro proceso de implementacion de programas de conrtrol de plagas a nuestros clientes en oportunidades realiza inspecciones previas para poder determinar el programa de aplicaciones que le propondremos a los mismos para controlar cada tipo de plaga que este tenga y los plaguicidas mas apropiados a usarse."
+            },
+            {
+                "text": "En estos tiempos y ya desde hace unas decadas las buenas fumigadoras hacemos inspecciones previas donde el perito evaluador ve los tipos de plagas que realmente hay, las caracteristicas de almacenaje de productos y ubicación del mobiliario, los alimentos si el cliente los tuviere, las caracteristicas de sus áreas de almacenaje y luego de esto con su experiencia diseñar un programa de aplicaciones de control de plagas."
+            },
+            {
+                "text": "Los programas de control consisten en actividades hechas por una fumigadora y otras realizadads por los propios clientes, los cuales deben almacenar de forma correcta, hacer el mantenimiento de limpieza igualmente e impermeabilizar su local, oficina o galpón de la mejor manera para evitar el ingreso y reingreso constante de nuevas plagas."
+            },
+            {
+                "text": "Otro tema que las fumigadoras abordan es el explicarle a sus clientes los tiempos en el que cuando estan infestados deben usar entre las aplicaciones que las fumigadsoras hacen para cada plaga y por supuesto los tiempos entre visita y visita que deben tener ellos cuando no tienen infestaciones de ninguna plaga. Eremplo:"
+            },
+            {
+                "text": "Suepermercado infestado de chiripas, cucarachas, roedores a nivel medio y moscas a noivel alto."
+            },
+            {
+                "text": "Debe según el tecnico de Dair hacer durante los tres primeros meses el siguiente plan de visitas."
+            },
+            {
+                "lead": "El control de chiripas y cuacaracahas",
+                "text": "debe ser realizado todos los meses, haciendo 2 aplicaciones el primer mes a razon de la inicial y la segunda a los 7 dias posteriores. Luego hacer la del segundo mes 24 dias despues y luego 1 cada 30 dias."
+            },
+            {
+                "lead": "El control de roedores",
+                "text": "que presenta actualmente una infestación media debe tener el siguiente programa de aplicaciones de rodenticidas de cebos parafiunados, cebo en granulos y cebos líquidos: La visita inicial, y las siguientes a los 5, 9, 15, 22 ,30, 45, 60 y 75 dias para un total de 8 visitas en 3 meses."
+            },
+            {
+                "lead": "El control de insectos voladores",
+                "text": "el cual no puede ser producido sino en conjunto entre el cliente 80% y la fumigadora 20% aproximadamente, debe ser realizado con una buena aspersion de paredes con insecticidas de bajo olor y accion residual, siendo los concentrados emulsionbables los mas recomendables, ayudado para produciur el control por unos dias con una termonebulizacion. El cliente debera imperarmibilizar su local contra esta plaga de salud publica que es voladora para evitar que a diario su local se reinfeste de la misma. La impearmibilizacion conciste en colocar cortinas de aire, telas metalicas o de material plastico con capacidad de soportar rayus del sol y puertas que eviten el ingreso de los voladores."
+            },
+            {
+                "text": "Si el cliente cumple con los programas de aplicaciones que la fumigadora recomiende normalmente lograra mantener su local libre de plagas."
+            },
+            {
+                "text": "Tanto locales, edificaciones como viviendas y cualquier estructura puede mantenerse a niveles de exclusion y control de plagas si los dueños y/o encargados de los mismos llevan a cabo buenos programas de control y mantenimiento constante con alguna buena fumigadora."
+            },
+            {
+                "text": "Dair Fuigaciones esta a su orden para todo tipo de asesorias que ustedes necesiten en control de plagas."
+            }
+        ]
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "categories": [
+        {
+            "id": "residencial",
+            "slug": "servicios-residenciales",
+            "title": "Servicios Residenciales",
+            "bannerImage": "servicios-residenciales.jpg",
+            "summary": "",
+            "details": [
+                {
+                    "id": "res-01",
+                    "title": "",
+                    "description": "",
+                    "image": "servicios/servicios-residenciales/service-details-01.png"
+                }
+            ]
+        },
+        {
+            "id": "comercial-industrial",
+            "slug": "comercial-industrial",
+            "title": "Comercial e Industrial",
+            "bannerImage": "comercial-e-industrial.jpg",
+            "summary": "",
+            "details": [
+                {
+                    "id": "com-01",
+                    "title": "",
+                    "description": "",
+                    "image": "servicios/comercial-industrial/service-details-01.png"
+                }
+            ]
+        },
+        {
+            "id": "inspecciones",
+            "slug": "sistema-de-inspecciones",
+            "title": "Sistema de Inspecciones",
+            "bannerImage": "",
+            "summary": "",
+            "steps": []
+        },
+        {
+            "id": "tratamiento-covid",
+            "slug": "tratamiento-covid",
+            "title": "Tratamiento Especial / Desinfección",
+            "bannerImage": "tratamiento-covid.jpg",
+            "summary": "",
+            "details": [
+                {
+                    "id": "cov-01",
+                    "title": "",
+                    "description": "",
+                    "image": "servicios/tratamiento-covid/tratamiento-covid-1.jpg"
+                }
+            ]
+        }
+    ]
+}
